@@ -1,7 +1,7 @@
 {
   "name": "Çay Molası",
   "short_name": "Çay Molası",
-  "description": "Demlik çay, ev yapımı tatlı ve kahvaltı sunan çay evi; görseller temsilîdir.",
+  "description": "A tea house serving pot tea, homemade sweets and breakfast; images are representative.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
